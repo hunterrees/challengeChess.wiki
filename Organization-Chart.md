@@ -1,1 +1,1 @@
-![Organization Chart](OrganizationChart.pdf)
+![Organization Chart](https://github.com/hunterrees/challengeChess/blob/master/OrganizationChart.pdf)
