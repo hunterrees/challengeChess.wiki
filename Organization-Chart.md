@@ -1,1 +1,1 @@
-![Organization Chart](https://github.com/hunterrees/challengeChess/blob/master/OrganizationChart.pdf)
+![Organization Chart](https://www.lucidchart.com/publicSegments/view/c27bc446-1c45-4e53-aa8c-c2e18db9ffa8/image.png)
