@@ -1,1 +1,1 @@
-[[OrganizationChart.pdf]]
+![Organization Chart](OrganizationChart.pdf)
