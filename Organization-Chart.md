@@ -1,1 +1,1 @@
-![](https://www.lucidchart.com/publicSegments/view/2208ef8c-b52c-4147-a3d2-54049162a1fc)
+[[OrganizationChart.pdf]]
