@@ -19,10 +19,10 @@ The goal of this project is to develop a chess app for both iOS and Android. The
 ### Team Members
 ***
 
-[Megan Arnell](https://github.com/megmoreno) - UX/UI Engineer & iOS Developer<br> 
 [Brennen Barney](https://github.com/bbarney7) - DBA & AI Developer<br>
 [Nick Bonner](https://github.com/jbonner6)- Chief Architect & iOS Developer<br>
 [Seth Lam](https://github.com/sethlam) - Quality Assurance & Android Developer<br>
+[Megan Moreno](https://github.com/megmoreno) - UX/UI Engineer & iOS Developer<br> 
 [Zach Nelson](https://github.com/ztnelson01) - UX/UI Engineer & Android Developer<br>
 [Hunter Rees](https://github.com/hunterrees) - Project Manager & Back-End Developer<br>
 [Ryan Savage](https://github.com/rysav) - Back-End Developer<br>
