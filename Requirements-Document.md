@@ -15,7 +15,7 @@ Critical – C<br>
 Important – I<br>
 Extra - E<br>	
 
-## User Requirements
+## User
 
 -	1. **Registration**<br>
 a.	User creates an account with username, email, and password **C**<br>
