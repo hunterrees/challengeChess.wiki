@@ -1,14 +1,6 @@
 # Challenge Chess Requirements Document
 
 [View PDF Version Here](https://drive.google.com/file/d/0B0WF2PS5NH4mNEpGM1diMW8yVVk/view?usp=sharing)<br><br>
-Brennen Barney<br>
-Nick Bonner<br>
-Seth Lam<br>
-Megan Moreno<br>
-Zach Nelson<br>
-Hunter Rees<br>
-Ryan Savage<br>
-Brian Tiu<br>
 
 _Key_<br>
 Critical – C<br>
