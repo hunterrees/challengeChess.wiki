@@ -1,2 +1,2 @@
 ![](https://www.lucidchart.com/publicSegments/view/1fdb8900-233b-49ed-bc45-b949ccac4a57/image.jpeg)
-[Click for larger image](https://www.lucidchart.com/publicSegments/view/1fdb8900-233b-49ed-bc45-b949ccac4a57/image.jpeg)
+[Click for larger image of PERT Chart](https://www.lucidchart.com/publicSegments/view/1fdb8900-233b-49ed-bc45-b949ccac4a57/image.jpeg)
