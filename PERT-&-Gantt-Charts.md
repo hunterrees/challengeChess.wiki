@@ -1,2 +1,2 @@
-![](https://www.lucidchart.com/publicSegments/view/201aa654-03f6-4b76-8b3d-e01a07f61514/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/c2cf41ea-94ab-4bd7-8a3c-dbcac9569d68/image.jpeg)
 [Click for larger image](https://www.lucidchart.com/publicSegments/view/201aa654-03f6-4b76-8b3d-e01a07f61514/image.jpeg)
