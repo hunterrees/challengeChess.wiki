@@ -1,2 +1,2 @@
-![Organization Chart](https://www.lucidchart.com/publicSegments/view/00ca021d-3a39-4077-906c-cb16d9fd4560/image.png)
-[Click for larger image](https://www.lucidchart.com/publicSegments/view/00ca021d-3a39-4077-906c-cb16d9fd4560/image.png)
+![Organization Chart](https://www.lucidchart.com/publicSegments/view/6dc7520d-d519-4d73-ad45-079e64df3bf2/image.jpeg)
+[Click for larger image](https://www.lucidchart.com/publicSegments/view/6dc7520d-d519-4d73-ad45-079e64df3bf2/image.jpeg)
