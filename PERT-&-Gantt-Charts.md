@@ -1,3 +1,3 @@
 ![](https://www.lucidchart.com/publicSegments/view/666a802e-b6de-404a-ab5f-8ab341d5e0af/image.jpeg)
 [Click for larger image of PERT Chart](https://www.lucidchart.com/publicSegments/view/666a802e-b6de-404a-ab5f-8ab341d5e0af/image.jpeg)<br><br>
-[Click Gantt Chart](https://drive.google.com/open?id=0B0WF2PS5NH4mUUlRRU1UOFBOcWM)
+[Click Gantt Chart](https://drive.google.com/open?id=0B0WF2PS5NH4mV1ZQcGVmQUJZT3M)
