@@ -1,8 +1,26 @@
 # Challenge Chess Requirements Document
 
-[View PDF Version Here](https://drive.google.com/file/d/0B0WF2PS5NH4mNEpGM1diMW8yVVk/view?usp=sharing)<br>
+[View PDF Version Here](https://drive.google.com/open?id=0B0WF2PS5NH4mWk0xdjdHR0ZUOHM)<br>
 
-_Key_<br>
+**Purpose of Document**
+
+The purpose of this document is to give an overview of our product and the specific requirements associated with the overall product we hope to complete.
+
+**Product Purpose**
+
+Our goal is to create an elegant chess application that allows for users around the world to play against each other and an A.I. that learns as it plays. While there are many chess apps out there, we believe our app’s cloud-based machine learning A.I. component makes it unique.
+
+
+**Minimal Viable Product**
+
+The key below outlines the importance of each individual requirement. All Critical requirements are part of our minimal viable product. On a high level our MVP will include the following:
+
+* Ability to Register & Login to our app using an account
+* Local Gameplay against an A.I.
+* Online Gameplay against another user
+* Online Gameplay against our machine learning A.I.
+
+**_Key_**<br>
 Critical – C<br>
 Important – I<br>
 Extra - E<br>	
