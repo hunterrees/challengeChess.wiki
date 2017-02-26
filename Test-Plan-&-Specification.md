@@ -1,4 +1,4 @@
-coming soon[Click for PDF of Test Plan](https://drive.google.com/open?id=0B0WF2PS5NH4mSXJ6WkE4eGlfMUk)
+[Click for PDF of Test Plan](https://drive.google.com/open?id=0B0WF2PS5NH4mSXJ6WkE4eGlfMUk)
 
 
 ## Objectives
